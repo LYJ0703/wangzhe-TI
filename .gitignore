@@ -2,3 +2,9 @@ node_modules/
 dist/
 .DS_Store
 .vscode/
+.nvmrc
+vercel.json
+clean-and-push.sh
+test/
+public/data/mbti/
+public/data/*.bak
